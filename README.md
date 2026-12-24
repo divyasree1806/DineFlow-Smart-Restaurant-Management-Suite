@@ -1,4 +1,4 @@
-# DineFlow – Smart Restaurant Management System
+# DineFlow – Smart Restaurant Management Suite
 
 A Full-Stack MERN-Based Restaurant Management Suite
 
