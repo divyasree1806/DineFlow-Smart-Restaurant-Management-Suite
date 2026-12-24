@@ -313,8 +313,6 @@ Potential improvements include:
 
 ## Project Status
 
-**Development in Progress**
-
 DineFlow is being developed as a full-stack academic project. Development is organized into multiple phases, with features being implemented and tested progressively.
 
 ---
