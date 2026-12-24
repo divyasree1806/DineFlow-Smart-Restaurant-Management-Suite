@@ -1,0 +1,32 @@
+{
+  "watch": [
+    "server.js",
+    "config",
+    "controllers",
+    "middleware",
+    "models",
+    "routes",
+    "services",
+    "sockets",
+    "utils"
+  ],
+  "ignore": [
+    "node_modules",
+    "data",
+    "scripts",
+    "logs",
+    "tmp",
+    "uploads",
+    "*.log",
+    "*.tmp",
+    ".smoke_*",
+    ".t_*",
+    "README.md",
+    "package-lock.json",
+    ".env",
+    ".env.example"
+  ],
+  "ext": "js,mjs,cjs,json",
+  "delay": 500,
+  "signal": "SIGTERM"
+}
