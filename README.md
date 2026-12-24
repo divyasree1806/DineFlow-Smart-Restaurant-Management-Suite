@@ -327,6 +327,6 @@ Contributions and suggestions are welcome.
 4. Commit and push your changes.
 5. Submit a pull request.
 
-Please ensure that changes are tested before submitting them.
+
 
 ---
